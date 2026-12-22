@@ -3,3 +3,8 @@ temporary screenshots/
 _old_site_*/
 *.pdf
 .DS_Store
+CLAUDE.md
+serve.mjs
+screenshot.mjs
+package.json
+package-lock.json
