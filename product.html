@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Двері Athos EI30 10 — Open Door</title>
+<meta name="title-ru" content="Двери Athos EI30 10 — Open Door">
+<meta name="description" content="Протипожежні вхідні двері Athos EI30 10: клас вогнестійкості EI30, звукоізоляція до 37 дБ, 19 кольорів.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { corePlugins: { preflight: false } }</script>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  /* ---------- Hero ---------- */
+  .p-hero { display: grid; }
+  .p-hero__media { background: var(--panel); display: flex; justify-content: center; padding: 40px 0; }
+  .p-hero__media img { width: 46%; max-width: 304px; height: auto; box-shadow: var(--shadow-float); }
+  .p-hero__info { padding: 40px var(--gutter) 0; }
+  @media (min-width: 992px) {
+    .p-hero { grid-template-columns: 42.3% 1fr; min-height: 852px; }
+    .p-hero__media { justify-content: flex-start; align-items: flex-start; padding: 58px 0 64px calc((100vw - var(--container)) / 2 + 6px); }
+    .p-hero__media img { width: 304px; }
+    .p-hero__info { padding: 66px calc((100vw - var(--container)) / 2 + 7px) 0 80px; }
+  }
+  @media (min-width: 992px) and (max-width: 1240px) { .p-hero__media { padding-left: var(--gutter); } .p-hero__info { padding-right: var(--gutter); padding-left: 48px; } }
+  .p-title { font-size: clamp(40px, 5vw, 68px); line-height: 1.1; letter-spacing: -.03em; }
+  .p-sub { margin-top: 34px; font-size: 18px; line-height: 1.5; color: #6f6f6f; max-width: 520px; }
+  .p-height-l { margin-top: 38px; font-size: 14px; color: var(--faint); }
+  .p-height { font-family: var(--f-display); font-weight: 800; font-size: 23px; color: #2b2b2b; letter-spacing: -.01em; }
+
+  .ptable { margin-top: 26px; }
+  .ptable__row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 12px; align-items: center; border-bottom: 1px solid #dcdcdc; padding: 18px 0 14px; }
+  .ptable__row > :first-child { grid-column: 1 / -1; }
+  .ptable__head > :first-child { display: none; }
+  @media (min-width: 560px) { .ptable__row { grid-template-columns: 1fr 148px 148px; gap: 0; } .ptable__row > :first-child { grid-column: auto; } .ptable__head > :first-child { display: block; } }
+  .ptable__head { padding: 0 0 6px; border-bottom: 1px solid #cfcfcf; }
+  .ptable__head span { font: 800 10px var(--f-display); color: var(--faint); letter-spacing: .06em; text-transform: uppercase; }
+  .ptable h3 { font-size: 17px; letter-spacing: -.01em; color: #232323; }
+  .ptable .colors { margin-top: 2px; max-width: 240px; font: 500 10.5px/1.45 var(--f-body); letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
+  .ptable .price { font-size: 17px; color: #6a6a6a; font-weight: 500; white-space: nowrap; }
+  .fav-link { display: inline-flex; align-items: center; gap: 14px; margin: 38px 0 0 30px; font: 600 12.5px var(--f-body); letter-spacing: .05em; text-transform: uppercase; transition: opacity .25s var(--ease-out), transform .35s var(--ease); }
+  .fav-link svg { width: 21px; height: 21px; transition: transform .45s var(--ease), fill .2s; }
+  .fav-link:hover { opacity: .65; }
+  .fav-link:active svg { transform: scale(.8); }
+  .fav-link[aria-pressed="true"] svg { fill: var(--orange); stroke: var(--orange); }
+  .fav-link .on-t { display: none; } .fav-link[aria-pressed="true"] .on-t { display: inline; } .fav-link[aria-pressed="true"] .off-t { display: none; }
+
+  /* ---------- Text sections ---------- */
+  .sec { margin-top: 140px; }
+  @media (min-width: 992px) { .sec { margin-top: 230px; } }
+  .sub-h { font-size: 23px; letter-spacing: -.02em; }
+  .prose { margin-top: 22px; max-width: 680px; font-size: 17px; line-height: 1.6; }
+  .prose p { margin: 0; }
+  .prose sub { line-height: 0; }
+  .block { margin-top: 54px; }
+  .block + .block { margin-top: 70px; }
+
+  /* ---------- Colours ---------- */
+  .colors-grid { display: grid; gap: 20px; margin-top: 76px; }
+  @media (min-width: 992px) { .colors-grid { grid-template-columns: 268px 1fr; } }
+  .count-tile { background: var(--orange); color: #fff; padding: 20px 26px; min-height: 140px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 18px 40px -22px rgba(236, 136, 56, .8); }
+  @media (min-width: 992px) { .count-tile { height: 270px; } }
+  .count-tile b { font: 400 76px/1 var(--f-body); letter-spacing: -.04em; }
+  .count-tile span { font: 800 18px var(--f-display); margin-bottom: 18px; }
+  .swatches { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px 16px; }
+  @media (min-width: 640px) { .swatches { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 992px) { .swatches { padding-left: 0; gap: 30px 24px; } }
+  .sw { display: flex; align-items: center; gap: 18px; }
+  @media (min-width: 992px) { .sw { gap: 30px; } }
+  .sw figure { margin: 0; flex: 0 0 auto; width: 84px; height: 84px; padding: 9px; background: #fff; border: 1px solid #d4d4d4; transition: transform .45s var(--ease); }
+  @media (min-width: 992px) { .sw figure { width: 117px; height: 117px; padding: 10px; } }
+  .sw figure img { width: 100%; height: 100%; object-fit: cover; }
+  .sw:hover figure { transform: translateY(-3px); }
+  .sw p { margin: 0; font-size: 15px; line-height: 1.6; }
+
+  /* ---------- Specs ---------- */
+  .specs { display: grid; gap: 56px; margin-top: 76px; }
+  @media (min-width: 768px) { .specs { grid-template-columns: 1fr 1fr; gap: 20px; } }
+  .specs h3 { font-size: 23px; letter-spacing: -.02em; padding-bottom: 22px; border-bottom: 1px solid #dcdcdc; }
+  .specs ul { list-style: none; margin: 0; padding: 0; }
+  .specs li { padding: 12px 0; border-bottom: 1px solid #dcdcdc; font-size: 15px; }
+  .opt-head { display: grid; grid-template-columns: 1fr 1fr; padding: 16px 12px; }
+  .opt-head span { font: 800 11px var(--f-display); color: #8d8d8d; text-transform: uppercase; letter-spacing: .03em; }
+  .opt-empty { padding: 4px 12px; font-size: 14px; color: var(--muted); }
+
+  /* ---------- Features ---------- */
+  .feat { position: relative; display: grid; align-items: center; gap: 40px; padding: 60px 0; }
+  .feat::before { content: ""; position: absolute; top: 0; bottom: 0; background: var(--panel); z-index: -1; }
+  .feat--l::before { left: calc(-1 * (100vw - 100%) / 2); right: 70px; }
+  .feat--r::before { right: calc(-1 * (100vw - 100%) / 2); left: 70px; }
+  @media (max-width: 991px) { .feat--l::before, .feat--r::before { left: calc(-1 * var(--gutter)); right: calc(-1 * var(--gutter)); } }
+  @media (min-width: 992px) {
+    .feat { grid-template-columns: 1fr 1fr; padding: 120px 0; gap: 60px; }
+    .feat--l { grid-template-columns: 340px 1fr; min-height: 975px; }
+    .feat--l .feat__media { justify-self: end; margin-right: 0; }
+    .feat--r { grid-template-columns: 733px 1fr; padding: 120px 0; }
+    .feat--r .feat__media { margin-left: 0; }
+  }
+  .feat-wrap { overflow-x: clip; }
+  .feat-wrap .wrap > .feat + .feat { margin-top: 180px; }
+  .feat__ico { width: 40px; height: 40px; color: var(--orange-ink); }
+  .feat h3 { font-size: 21px; letter-spacing: -.02em; margin-top: 26px; }
+  .feat p { margin: 18px 0 0; font-size: 16.5px; line-height: 1.65; max-width: 340px; }
+  .feat__media { position: relative; overflow: hidden; }
+  .feat__media img { width: 100%; height: auto; }
+  .feat--r .feat__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.12), transparent 40%); pointer-events: none; }
+  .feat-cut img { max-width: 528px; }
+  @media (min-width: 992px) { .feat--l .feat__media.feat-fan { align-self: start; margin-top: -120px; } }
+  .feat-fan img { max-width: 733px; }
+  @media (min-width: 992px) { .feat--fan { min-height: 0; } }
+</style>
+</head>
+<body data-page="product">
+<div id="site-header"></div>
+
+<main>
+  <!-- Hero -->
+  <section class="p-hero">
+    <div class="p-hero__media grain">
+      <img src="assets/img/athos-door.png" width="374" height="900" alt="Двері Athos EI30 10 у кольорі горіх Челіні" data-ru-alt="Двери Athos EI30 10 в цвете орех Челини">
+    </div>
+    <div class="p-hero__info">
+      <h1 class="p-title" data-ru-html="Двери Athos<br>EI30 10">Двері Athos<br>EI30 10</h1>
+      <p class="p-sub" data-ru="Дверные полотна с четвертью, противопожарные, внутренние входные">Дверні полотна з четвертю, протипожежні, внутрішні вхідні</p>
+      <div class="p-height-l" data-ru="Высота полотна:">Висота полотна:</div>
+      <div class="p-height">2043 mm</div>
+
+      <div class="ptable" role="table" aria-label="Ціни" data-ru-aria-label="Цены">
+        <div class="ptable__row ptable__head" role="row"><span role="columnheader"></span><span role="columnheader" data-ru="Цена без НДС">Ціна без ПДВ</span><span role="columnheader" data-ru="Цена с НДС">Ціна з ПДВ</span></div>
+        <div id="priceRows"></div>
+      </div>
+
+      <button class="fav-link" type="button" data-fav="athos-ei30-10">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2Z"/></svg>
+        <span class="off-t" data-ru="Добавить в избранное">Додати до обраного</span><span class="on-t" data-ru="В избранном">В обраному</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="wrap sec" id="about-model">
+    <div class="shead"><div><div class="eyebrow" data-ru="Узнайте детали">Дізнайтеся деталі</div><h2 data-ru="О модели">Про модель</h2></div><span class="rule"></span></div>
+
+    <div class="block">
+      <h3 class="sub-h" data-ru="Конструкция">Конструкція</h3>
+      <div class="prose">
+        <p data-ru-html="Рама полотна из клееного хвойного бруса, заполнение — сплошная ДСП.<br>ТЕХНИЧЕСКИЕ ДВЕРИ ATHOS СООТВЕТСТВУЮТ:<br>» класс огнестойкости: EI<sub>2</sub>30 со стальной коробкой<br>» класс огнестойкости: EI<sub>1</sub>30 с деревянной коробкой<br>» класс дымонепроницаемости: Sa, S<sub>200</sub><br>» класс механической прочности: 3<br>» класс звукоизоляции: Rw=32 dB<br>» класс звукоизоляции: Rw=37 dB с деревянной коробкой и стационарным стальным или деревянным порогом">Рама полотна з клеєного хвойного бруса, заповнення — суцільна ДСП.<br>ТЕХНІЧНІ ДВЕРІ ATHOS ВІДПОВІДАЮТЬ:<br>» клас вогнестійкості: EI<sub>2</sub>30 зі сталевою коробкою<br>» клас вогнестійкості: EI<sub>1</sub>30 з дерев’яною коробкою<br>» клас димонепроникності: Sa, S<sub>200</sub><br>» клас механічної міцності: 3<br>» клас звукоізоляції: Rw=32 dB<br>» клас звукоізоляції: Rw=37 dB з дерев’яною коробкою та стаціонарним сталевим або дерев’яним порогом</p>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3 class="sub-h" data-ru="Применение">Застосування</h3>
+      <div class="prose" style="max-width:545px">
+        <p data-ru="Внутренние входные противопожарные двери для жилых домов, общественных зданий и общежитий, а также хозяйственных и технических помещений.">Внутрішні вхідні протипожежні двері для житлових будинків, громадських будівель і гуртожитків, а також господарських і технічних приміщень.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="margin-top:90px">
+    <div class="shead"><div><h2 data-ru="Виды полотен">Види полотен</h2></div><span class="rule"></span></div>
+    <div class="block" style="margin-top:78px">
+      <h3 class="sub-h" data-ru="Полотно с четвертью">Полотно з четвертю</h3>
+      <div class="prose">
+        <p data-ru-html="Сплошная ДСП<br>Прямая кромка<br>3 трёхсекционные петли<br>Врезной замок под цилиндр">Суцільна ДСП<br>Пряма кромка<br>3 трисекційні петлі<br>Врізний замок під циліндр</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Colours -->
+  <section class="wrap" style="margin-top:96px" id="colors">
+    <div class="shead"><div><div class="eyebrow" data-ru="Цвета">Кольори</div><h2 data-ru="Доступно в 19 цветах">Доступно в 19 кольорах</h2></div><span class="rule"></span></div>
+    <div class="colors-grid">
+      <div class="count-tile"><b>19</b><span>DRE-Cpl</span></div>
+      <ul class="swatches" id="swatches"></ul>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="wrap sec" style="margin-top:150px">
+    <div class="shead"><div><div class="eyebrow" data-ru="Модель Athos EI30 10 в цифрах">Модель Athos EI30 10 у цифрах</div><h2 data-ru="Технические данные">Технічні дані</h2></div><span class="rule"></span></div>
+    <div class="specs">
+      <div>
+        <h3 data-ru="В стандарте">У стандарті</h3>
+        <ul>
+          <li data-ru="замок под цилиндр">замок під циліндр</li>
+          <li data-ru="3 трёхсекционные петли">3 трисекційні петлі</li>
+          <li data-ru="заполнение — сплошная ДСП">заповнення — суцільна ДСП</li>
+          <li data-ru="рама из хвойной древесины">рама з хвойної деревини</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-ru="Опции за доплату">Опції за доплату</h3>
+        <div class="opt-head"><span data-ru="Без НДС">Без ПДВ</span><span data-ru="С НДС">З ПДВ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="wrap" style="margin-top:100px">
+    <div class="shead"><div><div class="eyebrow" data-ru="Конструкция">Конструкція</div><h2 data-ru="Особенности">Особливості</h2></div><span class="rule"></span></div>
+  </section>
+
+  <div class="feat-wrap" style="margin-top:74px">
+    <div class="wrap">
+      <div class="feat feat--l">
+        <div>
+          <svg class="feat__ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="38" height="38"/><path d="M1 13 13 1M1 25 25 1M1 37 30 8M10 39l20-20M22 39l8-8M30 1v38"/></svg>
+          <h3 data-ru="Щитовая конструкция">Щитова конструкція</h3>
+          <p data-ru="Щитовые двери с сосновой обвязкой, скрытой внутри конструкции. Заполнение — сплошная ДСП.">Щитові двері з сосновою обв’язкою, прихованою всередині конструкції. Заповнення — суцільна ДСП.</p>
+        </div>
+        <div class="feat__media feat-cut"><img src="assets/img/construction.png" width="600" height="601" alt="Розріз полотна: соснова обв’язка і суцільна ДСП" data-ru-alt="Разрез полотна: сосновая обвязка и сплошная ДСП"></div>
+      </div>
+
+      <div class="feat feat--r" style="margin-top:180px">
+        <div class="feat__media"><img src="assets/img/interior.jpg" width="750" height="594" alt="Двері Athos у коридорі житлового будинку" data-ru-alt="Двери Athos в коридоре жилого дома"></div>
+        <div>
+          <svg class="feat__ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="38" height="38"/><path d="M1 30h38M1 34h38M8 30V12M8 6v2M14 30V8h10v22M16 12h6M16 17h6M30 30V8h7v22M32 12h3M32 17h3"/></svg>
+          <h3 data-ru="Внутренние входные двери">Внутрішні вхідні двері</h3>
+          <p data-ru="Высокий класс отделки, лучшие материалы и дизайн, который притягивает взгляд — внутренние входные двери становятся визитной карточкой любого интерьера.">Високий клас оздоблення, найкращі матеріали та дизайн, що привертає погляд — внутрішні вхідні двері стають візитівкою будь-якого інтер’єру.</p>
+        </div>
+      </div>
+
+      <div class="feat feat--l feat--fan" style="margin-top:180px">
+        <div>
+          <svg class="feat__ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="13" cy="9" rx="11" ry="5"/><ellipse cx="13" cy="9" rx="3.5" ry="1.6"/><path d="M2 9v5c0 2.8 5 5 11 5h26M2 14v5c0 2.8 5 5 11 5h26M2 19v5c0 2.8 5 5 11 5h26M24 9v5"/></svg>
+          <h3 data-ru="Ламинат CPL">Ламінат CPL</h3>
+          <p data-ru="Повышенная износостойкость покрытия, широкая палитра цветов и простой уход. Ламинат CPL подходит не только для частных домов, но и для офисов, гостиниц и общественных зданий.">Підвищена зносостійкість покриття, широка палітра кольорів і простий догляд. Ламінат CPL підходить не лише для приватних будинків, а й для офісів, готелів і громадських будівель.</p>
+        </div>
+        <div class="feat__media feat-fan"><img src="assets/img/samples.jpg" width="750" height="594" alt="Віяло зразків покриття" data-ru-alt="Веер образцов покрытия"></div>
+      </div>
+
+      <div class="feat feat--r" style="margin-top:180px">
+        <div class="feat__media"><img src="assets/img/placeholder.svg" width="733" height="580" alt=""></div>
+        <div>
+          <svg class="feat__ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 2h34v18c0 9-8 15-17 18C11 35 3 29 3 20V2Z"/><path d="M20 30c-4 0-6-3-6-6 0-4 3-5 4-9 2 2 1 4 2 5 1-1 1-2 1-3 3 2 5 4 5 7 0 3-2 6-6 6Z"/><path d="M20 30c-1.6 0-2.6-1.2-2.6-2.6 0-1.8 1.6-2.4 2.2-4 .9 1 2.9 2.2 2.9 4 0 1.4-1 2.6-2.5 2.6Z"/></svg>
+          <h3 data-ru="Огнестойкость">Вогнестійкість</h3>
+          <p data-ru="Двери устойчивы к пламени и распространению огня. Класс EI 30 или EI 60 — устойчивость к огню и высоким температурам в течение 30 или 60 минут.">Двері стійкі до полум’я та поширення вогню. Клас EI 30 або EI 60 — стійкість до вогню й високих температур протягом 30 або 60 хвилин.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="site-contact"></div>
+<div id="site-footer"></div>
+
+<script>
+  // Product data — edit prices/colours here
+  const COLORS_UK = 'Акація 0,2 мм, Бетон 2 0,2 мм, Білий CP_W0118 0,15 мм, Білий молочний 0,2 мм, Дуб Грей 0,2 мм, Дуб медовий 0,2 мм, Дуб Валлійський 0,2 мм, Каштан 0,2 мм, Горіх 0,2 мм, Горіх Челіні 0,2 мм, Горіх палений 0,2 мм, Попелястий 0,2 мм, Сірий темний 0,2 мм';
+  const COLORS_RU = 'Акация 0,2 мм, Бетон 2 0,2 мм, Белый CP_W0118 0,15 мм, Белый молочный 0,2 мм, Дуб Грей 0,2 мм, Дуб медовый 0,2 мм, Дуб Валлийский 0,2 мм, Каштан 0,2 мм, Орех 0,2 мм, Орех Челини 0,2 мм, Орех жжёный 0,2 мм, Пепельный 0,2 мм, Тёмно-серый 0,2 мм';
+  const PRICES = [
+    { name: 'Cpl 0,15–0,20 мм', uk: COLORS_UK, ru: COLORS_RU, net: '1 489,00 zł', gross: '1 831,47 zł' },
+    { name: 'Cpl 0,7 мм', uk: COLORS_UK, ru: COLORS_RU, net: '1 728,00 zł', gross: '2 125,44 zł' },
+    { name: 'DRE-Cpl — група 2', nameRu: 'DRE-Cpl — группа 2', uk: 'Дуб Віченца натуральний, Дуб Віченца сірий', ru: 'Дуб Виченца натуральный, Дуб Виченца серый', net: '1 639,00 zł', gross: '2 015,97 zł' }
+  ];
+  const SWATCHES = [
+    ['akacja', 'Акація<br>0,2 мм', 'Акация<br>0,2 мм'],
+    ['beton-2', 'Бетон 2<br>0,2 мм', 'Бетон 2<br>0,2 мм'],
+    ['bialy-cp', 'Білий<br>CP_W0118<br>0,15 мм', 'Белый<br>CP_W0118<br>0,15 мм'],
+    ['bialy-mleczny', 'Білий<br>молочний<br>0,2 мм', 'Белый<br>молочный<br>0,2 мм'],
+    ['czarny-st', 'Чорний ST', 'Чёрный ST'],
+    ['dab-casella', 'Дуб Казелла<br>світлий', 'Дуб Казелла<br>светлый'],
+    ['dab-gray', 'Дуб Грей<br>0,2 мм', 'Дуб Грей<br>0,2 мм'],
+    ['dab-kendal', 'Дуб Кендал<br>натуральний', 'Дуб Кендал<br>натуральный'],
+    ['dab-miodowy', 'Дуб медовий<br>0,2 мм', 'Дуб медовый<br>0,2 мм'],
+    ['vicenza-grey', 'Дуб Віченца<br>сірий', 'Дуб Виченца<br>серый'],
+    ['vicenza-naturalny', 'Дуб Віченца<br>натуральний', 'Дуб Виченца<br>натуральный'],
+    ['dab-walijski', 'Дуб Валлійський<br>0,2 мм', 'Дуб Валлийский<br>0,2 мм'],
+    ['hikora', 'Гікорі<br>натуральний', 'Гикори<br>натуральный'],
+    ['kaszmir', 'Кашемір CPL', 'Кашемир CPL'],
+    ['orzech', 'Горіх<br>0,2 мм', 'Орех<br>0,2 мм'],
+    ['orzech-celini', 'Горіх Челіні<br>0,2 мм', 'Орех Челини<br>0,2 мм'],
+    ['orzech-palony', 'Горіх<br>палений<br>0,2 мм', 'Орех<br>жжёный<br>0,2 мм'],
+    ['popiel', 'Попелястий 0,2 мм', 'Пепельный 0,2 мм'],
+    ['szary-ciemny', 'Сірий<br>темний<br>0,2 мм', 'Тёмно-<br>серый<br>0,2 мм']
+  ];
+  document.getElementById('priceRows').innerHTML = PRICES.map(p => `
+    <div class="ptable__row" role="row">
+      <div role="cell"><h3${p.nameRu ? ` data-ru="${p.nameRu}"` : ''}>${p.name}</h3><div class="colors" data-ru="${p.ru}">${p.uk}</div></div>
+      <div class="price" role="cell">${p.net}</div><div class="price" role="cell">${p.gross}</div>
+    </div>`).join('');
+  document.getElementById('swatches').innerHTML = SWATCHES.map(([f, uk, ru]) => `
+    <li class="sw"><figure><img src="assets/img/swatches/${f}.jpg" width="95" height="95" alt=""></figure><p data-ru-html="${ru}">${uk}</p></li>`).join('');
+</script>
+<script src="assets/site.js"></script>
+</body>
+</html>
